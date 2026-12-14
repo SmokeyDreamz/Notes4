@@ -1,0 +1,36 @@
+html,
+body,
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 10px;
+}
+
+:root{
+    --light-blue: #2998ff;
+    --light-orange: #ff7730;
+    --secondary: ;
+    --h1: 7.594rem;
+    --h2: 5.063rem;
+    --h3: 3.375rem;
+    --h4: 2.25rem;
+    --h5: 1.5rem;
+}
+
+h1 {
+    background-color: var(--primary);
+}
+
+.dark {
+    --primary: var(--light-orange);
+}
+
+.light{
+    --primary: var(--light-blue);
+}
+
+h1{
+    background-color: var(--primary);
+}
+
